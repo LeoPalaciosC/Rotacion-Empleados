@@ -78,6 +78,9 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Datos de ejemplo generados localmente (ver notebooks/generar_datos_ejemplo.py)
+notebooks/datos/
+
 # IPython
 profile_default/
 ipython_config.py
