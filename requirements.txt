@@ -1,0 +1,11 @@
+# Dependencias para el análisis de rotación de empleados
+# Núcleo de análisis de datos
+pandas==3.0.5
+numpy==2.4.4
+openpyxl==3.1.5
+
+# Entorno Jupyter para ejecutar el notebook
+jupyterlab==4.6.3
+notebook==7.6.2
+nbconvert==7.17.1
+ipykernel==7.3.0
